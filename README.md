@@ -279,33 +279,6 @@ http://localhost:3000
 ```
 
 ---
-
-# 📸 Screenshots
-
-## Home Screen
-
-(Add Screenshot)
-
----
-
-## Voice Recording
-
-(Add Screenshot)
-
----
-
-## AI Conversation
-
-(Add Screenshot)
-
----
-
-## Chat History
-
-(Add Screenshot)
-
----
-
 # 📊 Key Highlights
 
 ✔ Full-stack AI application
