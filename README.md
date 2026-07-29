@@ -377,23 +377,8 @@ This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
-
-## B. Nihanth
-
-Software Engineer | Full Stack Developer | AI Enthusiast
-
-📧 Email:
-nihanth1006@gmail.com
-
-🔗 LinkedIn:
-https://linkedin.com/in/your-linkedin
-
-💻 GitHub:
-https://github.com/yourusername
-
 🌐 Portfolio:
-https://yourportfolio.com
+https://nihanthportfolio.netlify.app/
 
 ---
 
